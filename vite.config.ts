@@ -25,7 +25,7 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
-  base: './', // 部署在任意目录时推荐使用 './'
+  base: './dist/', // 部署在任意目录时推荐使用 './'
   build: {
     outDir: 'dist', // 打包输出目录
     emptyOutDir: true,

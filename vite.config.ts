@@ -13,7 +13,7 @@ export default defineConfig({
     viteStaticCopy({
       targets: [
         {
-          src: 'dist/index.html', // 构建完成后的 index.html
+          src: 'docs/index.html', // 构建完成后的 index.html
           dest: '', // 复制到 dist 根目录
           rename: '404.html', // 重命名为 404.html
         },
@@ -27,7 +27,7 @@ export default defineConfig({
   },
   base: './', // 部署在任意目录时推荐使用 './'
   build: {
-    outDir: 'dist', // 打包输出目录
+    outDir: 'docs', // 打包输出目录
     emptyOutDir: true,
   },
 })
